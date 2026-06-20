@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thai Primary English Word Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Offline teacher tool</p>
+        <h1>Thai Primary English Word Builder</h1>
+        <p class="intro">
+          Select letters, generate classroom vocabulary, print worksheets, or
+          run quick flashcard practice.
+        </p>
+      </div>
+      <div class="header-panel">
+        <span id="wordCount">0 words ready</span>
+        <button id="clearBtn" type="button">Clear</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="controls-section" aria-labelledby="lettersTitle">
+        <div class="section-heading">
+          <div>
+            <h2 id="lettersTitle">Choose Taught Sounds</h2>
+            <p>Select Jolly Phonics groups, digraphs, or custom letters for today.</p>
+          </div>
+          <button id="generateBtn" type="button">Generate 20 Words</button>
+        </div>
+        <div class="jolly-controls">
+          <label class="strict-toggle">
+            <input id="strictMode" type="checkbox" checked />
+            <span>Strict Jolly Phonics mode</span>
+          </label>
+          <span id="availableCount" class="available-count">0 valid words available</span>
+        </div>
+        <div class="progress-stats" aria-label="Jolly Phonics progression summary">
+          <div>
+            <span>Current group</span>
+            <strong id="currentGroup">None</strong>
+          </div>
+          <div>
+            <span>Total letters available</span>
+            <strong id="letterTotal">0</strong>
+          </div>
+          <div>
+            <span>Total valid words found</span>
+            <strong id="validTotal">0</strong>
+          </div>
+        </div>
+        <div class="control-block">
+          <h3>Jolly Phonics Groups</h3>
+          <div id="groupGrid" class="group-grid" aria-label="Jolly Phonics group selector"></div>
+        </div>
+        <div class="control-block">
+          <h3>Digraphs</h3>
+          <div id="digraphGrid" class="sound-grid" aria-label="Digraph selector"></div>
+        </div>
+        <div class="control-block">
+          <h3>Word Patterns</h3>
+          <div id="patternGrid" class="sound-grid" aria-label="Word pattern selector"></div>
+        </div>
+        <div class="control-block">
+          <h3>Custom Letters A-Z</h3>
+          <div id="letterGrid" class="letter-grid" aria-label="Letter selector"></div>
+        </div>
+        <div class="taught-summary">
+          <strong>Taught sounds:</strong>
+          <span id="taughtSounds">None selected</span>
+        </div>
+      </section>
+
+      <section class="mode-tabs" aria-label="Display mode">
+        <button class="tab is-active" data-mode="list" type="button">Teacher List</button>
+        <button class="tab" data-mode="worksheet" type="button">Worksheet</button>
+        <button class="tab" data-mode="flashcard" type="button">Flashcards</button>
+      </section>
+
+      <section id="message" class="message" role="status">
+        Choose letters and press Generate 20 Words.
+      </section>
+
+      <section id="listView" class="view is-active" aria-labelledby="listTitle">
+        <div class="section-heading">
+          <div>
+            <h2 id="listTitle">Vocabulary List</h2>
+            <p>Word, pronunciation, and Thai meaning for classroom preparation.</p>
+          </div>
+        </div>
+        <div id="wordList" class="word-list"></div>
+      </section>
+
+      <section id="worksheetView" class="view worksheet-view" aria-labelledby="worksheetTitle">
+        <div class="print-toolbar">
+          <div>
+            <h2 id="worksheetTitle">A4 Worksheet</h2>
+            <p>Print this page for handwriting and meaning practice.</p>
+          </div>
+          <button id="printBtn" type="button">Print Worksheet</button>
+        </div>
+        <article class="worksheet-page">
+          <div class="worksheet-header">
+            <h2>English Vocabulary Worksheet</h2>
+            <div class="student-fields">
+              <span>Name: ____________________</span>
+              <span>Class: ________</span>
+              <span>Date: __________</span>
+            </div>
+          </div>
+          <table class="worksheet-table">
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Word</th>
+                <th>Pronunciation</th>
+                <th>Thai Meaning</th>
+                <th>Write the Word</th>
+              </tr>
+            </thead>
+            <tbody id="worksheetBody"></tbody>
+          </table>
+        </article>
+      </section>
+
+      <section id="flashcardView" class="view flashcard-view" aria-labelledby="flashcardTitle">
+        <div class="section-heading">
+          <div>
+            <h2 id="flashcardTitle">Flashcards</h2>
+            <p>Use for whole-class drilling or small group review.</p>
+          </div>
+          <div class="flashcard-actions">
+            <button id="prevCard" type="button">Previous</button>
+            <button id="flipCard" type="button">Flip</button>
+            <button id="nextCard" type="button">Next</button>
+          </div>
+        </div>
+        <div class="flashcard-shell">
+          <button id="flashcard" class="flashcard" type="button" aria-label="Flip flashcard">
+            <span id="cardLabel" class="card-label">Word</span>
+            <strong id="cardWord">Ready?</strong>
+            <span id="cardPronunciation">Select letters first</span>
+            <span id="cardMeaning" class="card-meaning">Thai meaning appears on the back.</span>
+          </button>
+          <p id="cardProgress" class="card-progress">0 / 0</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div>
+        <strong>Jolly Phonics Worksheet Generator</strong>
+        <span>Developed by ครูโจ้</span>
+      </div>
+      <p>
+        Created to support English teaching<br />
+        for primary school students.
+      </p>
+      <div class="footer-meta">
+        <span>Free for educational use.</span>
+        <span>Version 1.0</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
