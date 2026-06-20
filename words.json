@@ -1,220 +1,3292 @@
 [
-  {"letter":"S","word":"sat","pronunciation":"sat","meaning":"นั่ง"},
-  {"letter":"S","word":"sit","pronunciation":"sit","meaning":"นั่ง"},
-  {"letter":"P","word":"pin","pronunciation":"pin","meaning":"เข็มหมุด"},
-  {"letter":"P","word":"pan","pronunciation":"pan","meaning":"กระทะ"},
-  {"letter":"P","word":"pat","pronunciation":"pat","meaning":"ตบเบา ๆ"},
-  {"letter":"T","word":"tap","pronunciation":"tap","meaning":"แตะเบา ๆ"},
-  {"letter":"N","word":"nap","pronunciation":"nap","meaning":"งีบหลับ"},
-  {"letter":"N","word":"nip","pronunciation":"nip","meaning":"หนีบ"},
-  {"letter":"T","word":"tin","pronunciation":"tin","meaning":"กระป๋อง"},
-  {"letter":"T","word":"tip","pronunciation":"tip","meaning":"ปลาย"},
-  {"letter":"A","word":"tan","pronunciation":"tan","meaning":"ผิวสีแทน"},
-  {"letter":"A","word":"ant","pronunciation":"ant","meaning":"มด"},
-  {"letter":"A","word":"an","pronunciation":"an","meaning":"หนึ่งอัน"},
-  {"letter":"A","word":"as","pronunciation":"az","meaning":"เหมือนกับ"},
-  {"letter":"A","word":"at","pronunciation":"at","meaning":"ที่"},
-  {"letter":"I","word":"in","pronunciation":"in","meaning":"ใน"},
-  {"letter":"I","word":"is","pronunciation":"iz","meaning":"เป็น / อยู่ / คือ"},
-  {"letter":"I","word":"it","pronunciation":"it","meaning":"มัน"},
-  {"letter":"P","word":"pip","pronunciation":"pip","meaning":"เมล็ดเล็ก"},
-  {"letter":"P","word":"pit","pronunciation":"pit","meaning":"หลุม"},
-  {"letter":"S","word":"sip","pronunciation":"sip","meaning":"จิบ"},
-  {"letter":"S","word":"sin","pronunciation":"sin","meaning":"บาป"},
-  {"letter":"S","word":"snap","pronunciation":"snap","meaning":"หักดังเป๊าะ"},
-  {"letter":"S","word":"snip","pronunciation":"snip","meaning":"ตัดเล็กน้อย"},
-  {"letter":"S","word":"spin","pronunciation":"spin","meaning":"หมุน"},
-  {"letter":"S","word":"spit","pronunciation":"spit","meaning":"ถ่มน้ำลาย"},
-  {"letter":"S","word":"span","pronunciation":"span","meaning":"ช่วงกว้าง"},
-  {"letter":"T","word":"tint","pronunciation":"tint","meaning":"สีอ่อน"},
-  {"letter":"P","word":"past","pronunciation":"past","meaning":"อดีต"},
-  {"letter":"P","word":"pant","pronunciation":"pant","meaning":"หอบ"},
-  {"letter":"S","word":"sand","pronunciation":"sand","meaning":"ทราย"},
-  {"letter":"H","word":"hand","pronunciation":"hand","meaning":"มือ"},
-  {"letter":"M","word":"milk","pronunciation":"milk","meaning":"นม"},
-  {"letter":"L","word":"lamp","pronunciation":"lamp","meaning":"โคมไฟ"},
-  {"letter":"T","word":"tent","pronunciation":"tent","meaning":"เต็นท์"},
-  {"letter":"G","word":"gift","pronunciation":"gift","meaning":"ของขวัญ"},
-  {"letter":"P","word":"pond","pronunciation":"pond","meaning":"บ่อน้ำ"},
-  {"letter":"J","word":"jump","pronunciation":"jump","meaning":"กระโดด"},
-  {"letter":"N","word":"nest","pronunciation":"nest","meaning":"รัง"},
-  {"letter":"S","word":"stop","pronunciation":"stop","meaning":"หยุด"},
-  {"letter":"S","word":"spot","pronunciation":"spot","meaning":"จุด"},
-  {"letter":"S","word":"swim","pronunciation":"swim","meaning":"ว่ายน้ำ"},
-  {"letter":"F","word":"frog","pronunciation":"frog","meaning":"กบ"},
-  {"letter":"C","word":"crab","pronunciation":"krab","meaning":"ปู"},
-  {"letter":"T","word":"trap","pronunciation":"trap","meaning":"กับดัก"},
-  {"letter":"C","word":"clap","pronunciation":"klap","meaning":"ปรบมือ"},
-  {"letter":"F","word":"flag","pronunciation":"flag","meaning":"ธง"},
-  {"letter":"S","word":"ship","pronunciation":"ship","meaning":"เรือ"},
-  {"letter":"S","word":"shop","pronunciation":"shop","meaning":"ร้านค้า"},
-  {"letter":"S","word":"shut","pronunciation":"shut","meaning":"ปิด"},
-  {"letter":"S","word":"shin","pronunciation":"shin","meaning":"หน้าแข้ง"},
-  {"letter":"S","word":"shell","pronunciation":"shel","meaning":"เปลือกหอย"},
-  {"letter":"D","word":"dish","pronunciation":"dish","meaning":"จาน"},
-  {"letter":"C","word":"chip","pronunciation":"chip","meaning":"มันฝรั่งแผ่น"},
-  {"letter":"C","word":"chat","pronunciation":"chat","meaning":"พูดคุย"},
-  {"letter":"C","word":"chin","pronunciation":"chin","meaning":"คาง"},
-  {"letter":"C","word":"chop","pronunciation":"chop","meaning":"สับ"},
-  {"letter":"R","word":"rich","pronunciation":"rich","meaning":"ร่ำรวย"},
-  {"letter":"M","word":"much","pronunciation":"much","meaning":"มาก"},
-  {"letter":"T","word":"thin","pronunciation":"thin","meaning":"ผอม / บาง"},
-  {"letter":"T","word":"this","pronunciation":"this","meaning":"นี้"},
-  {"letter":"T","word":"that","pronunciation":"that","meaning":"นั้น"},
-  {"letter":"T","word":"them","pronunciation":"them","meaning":"พวกเขา"},
-  {"letter":"B","word":"bath","pronunciation":"bath","meaning":"อาบน้ำ"},
-  {"letter":"P","word":"path","pronunciation":"path","meaning":"ทางเดิน"},
-  {"letter":"S","word":"sing","pronunciation":"sing","meaning":"ร้องเพลง"},
-  {"letter":"R","word":"ring","pronunciation":"ring","meaning":"แหวน"},
-  {"letter":"S","word":"song","pronunciation":"song","meaning":"เพลง"},
-  {"letter":"K","word":"king","pronunciation":"king","meaning":"พระราชา"},
-  {"letter":"L","word":"long","pronunciation":"long","meaning":"ยาว"},
-  {"letter":"B","word":"bang","pronunciation":"bang","meaning":"เสียงดังปัง"},
-  {"letter":"R","word":"rain","pronunciation":"rayn","meaning":"ฝน"},
-  {"letter":"P","word":"pain","pronunciation":"payn","meaning":"ความเจ็บปวด"},
-  {"letter":"T","word":"tail","pronunciation":"tayl","meaning":"หาง"},
-  {"letter":"S","word":"sail","pronunciation":"sayl","meaning":"แล่นเรือ"},
-  {"letter":"N","word":"nail","pronunciation":"nayl","meaning":"เล็บ / ตะปู"},
-  {"letter":"M","word":"mail","pronunciation":"mayl","meaning":"จดหมาย"},
-  {"letter":"S","word":"seed","pronunciation":"seed","meaning":"เมล็ด"},
-  {"letter":"F","word":"feet","pronunciation":"feet","meaning":"เท้า"},
-  {"letter":"M","word":"meet","pronunciation":"meet","meaning":"พบ"},
-  {"letter":"S","word":"sheep","pronunciation":"sheep","meaning":"แกะ"},
-  {"letter":"B","word":"boat","pronunciation":"boht","meaning":"เรือ"},
-  {"letter":"C","word":"coat","pronunciation":"koht","meaning":"เสื้อคลุม"},
-  {"letter":"R","word":"road","pronunciation":"rohd","meaning":"ถนน"},
-  {"letter":"S","word":"soap","pronunciation":"sohp","meaning":"สบู่"},
-  {"letter":"C","word":"coin","pronunciation":"koin","meaning":"เหรียญ"},
-  {"letter":"S","word":"soil","pronunciation":"soil","meaning":"ดิน"},
-  {"letter":"B","word":"boil","pronunciation":"boil","meaning":"ต้ม"},
-  {"letter":"A","word":"apple","pronunciation":"AP-ul","meaning":"แอปเปิล"},
-  {"letter":"A","word":"ant","pronunciation":"ant","meaning":"มด"},
-  {"letter":"A","word":"arm","pronunciation":"arm","meaning":"แขน"},
-  {"letter":"A","word":"air","pronunciation":"air","meaning":"อากาศ"},
-  {"letter":"A","word":"animal","pronunciation":"AN-i-mal","meaning":"สัตว์"},
-  {"letter":"B","word":"ball","pronunciation":"bawl","meaning":"ลูกบอล"},
-  {"letter":"B","word":"banana","pronunciation":"ba-NA-na","meaning":"กล้วย"},
-  {"letter":"B","word":"book","pronunciation":"book","meaning":"หนังสือ"},
-  {"letter":"B","word":"bag","pronunciation":"bag","meaning":"กระเป๋า"},
-  {"letter":"B","word":"bird","pronunciation":"berd","meaning":"นก"},
-  {"letter":"C","word":"cat","pronunciation":"kat","meaning":"แมว"},
-  {"letter":"C","word":"car","pronunciation":"kar","meaning":"รถยนต์"},
-  {"letter":"C","word":"cup","pronunciation":"kup","meaning":"ถ้วย"},
-  {"letter":"C","word":"cake","pronunciation":"kayk","meaning":"เค้ก"},
-  {"letter":"C","word":"chair","pronunciation":"chair","meaning":"เก้าอี้"},
-  {"letter":"D","word":"dog","pronunciation":"dawg","meaning":"สุนัข"},
-  {"letter":"D","word":"desk","pronunciation":"desk","meaning":"โต๊ะเรียน"},
-  {"letter":"D","word":"duck","pronunciation":"duk","meaning":"เป็ด"},
-  {"letter":"D","word":"door","pronunciation":"dor","meaning":"ประตู"},
-  {"letter":"D","word":"day","pronunciation":"day","meaning":"วัน"},
-  {"letter":"E","word":"egg","pronunciation":"eg","meaning":"ไข่"},
-  {"letter":"E","word":"ear","pronunciation":"eer","meaning":"หู"},
-  {"letter":"E","word":"eye","pronunciation":"ai","meaning":"ตา"},
-  {"letter":"E","word":"elephant","pronunciation":"EL-e-fant","meaning":"ช้าง"},
-  {"letter":"E","word":"eight","pronunciation":"ayt","meaning":"แปด"},
-  {"letter":"F","word":"fish","pronunciation":"fish","meaning":"ปลา"},
-  {"letter":"F","word":"fan","pronunciation":"fan","meaning":"พัดลม"},
-  {"letter":"F","word":"frog","pronunciation":"frog","meaning":"กบ"},
-  {"letter":"F","word":"foot","pronunciation":"foot","meaning":"เท้า"},
-  {"letter":"F","word":"family","pronunciation":"FAM-i-lee","meaning":"ครอบครัว"},
-  {"letter":"G","word":"goat","pronunciation":"goht","meaning":"แพะ"},
-  {"letter":"G","word":"girl","pronunciation":"gerl","meaning":"เด็กผู้หญิง"},
-  {"letter":"G","word":"green","pronunciation":"green","meaning":"สีเขียว"},
-  {"letter":"G","word":"game","pronunciation":"gaym","meaning":"เกม"},
-  {"letter":"G","word":"garden","pronunciation":"GAR-den","meaning":"สวน"},
-  {"letter":"H","word":"hat","pronunciation":"hat","meaning":"หมวก"},
-  {"letter":"H","word":"hand","pronunciation":"hand","meaning":"มือ"},
-  {"letter":"H","word":"house","pronunciation":"hows","meaning":"บ้าน"},
-  {"letter":"H","word":"hen","pronunciation":"hen","meaning":"แม่ไก่"},
-  {"letter":"H","word":"happy","pronunciation":"HAP-ee","meaning":"มีความสุข"},
-  {"letter":"I","word":"ice","pronunciation":"ais","meaning":"น้ำแข็ง"},
-  {"letter":"I","word":"ink","pronunciation":"ink","meaning":"หมึก"},
-  {"letter":"I","word":"insect","pronunciation":"IN-sekt","meaning":"แมลง"},
-  {"letter":"I","word":"island","pronunciation":"AI-land","meaning":"เกาะ"},
-  {"letter":"I","word":"ill","pronunciation":"il","meaning":"ป่วย"},
-  {"letter":"J","word":"jam","pronunciation":"jam","meaning":"แยม"},
-  {"letter":"J","word":"jar","pronunciation":"jar","meaning":"ขวดโหล"},
-  {"letter":"J","word":"juice","pronunciation":"joos","meaning":"น้ำผลไม้"},
-  {"letter":"J","word":"jacket","pronunciation":"JAK-et","meaning":"เสื้อแจ็กเก็ต"},
-  {"letter":"J","word":"jump","pronunciation":"jump","meaning":"กระโดด"},
-  {"letter":"K","word":"kite","pronunciation":"kait","meaning":"ว่าว"},
-  {"letter":"K","word":"key","pronunciation":"kee","meaning":"กุญแจ"},
-  {"letter":"K","word":"king","pronunciation":"king","meaning":"พระราชา"},
-  {"letter":"K","word":"knee","pronunciation":"nee","meaning":"หัวเข่า"},
-  {"letter":"K","word":"kitchen","pronunciation":"KITCH-en","meaning":"ห้องครัว"},
-  {"letter":"L","word":"lion","pronunciation":"LAI-on","meaning":"สิงโต"},
-  {"letter":"L","word":"lamp","pronunciation":"lamp","meaning":"โคมไฟ"},
-  {"letter":"L","word":"leaf","pronunciation":"leef","meaning":"ใบไม้"},
-  {"letter":"L","word":"leg","pronunciation":"leg","meaning":"ขา"},
-  {"letter":"L","word":"lemon","pronunciation":"LEM-on","meaning":"มะนาว"},
-  {"letter":"M","word":"moon","pronunciation":"moon","meaning":"ดวงจันทร์"},
-  {"letter":"M","word":"milk","pronunciation":"milk","meaning":"นม"},
-  {"letter":"M","word":"map","pronunciation":"map","meaning":"แผนที่"},
-  {"letter":"M","word":"mother","pronunciation":"MUTH-er","meaning":"แม่"},
-  {"letter":"M","word":"monkey","pronunciation":"MUNG-kee","meaning":"ลิง"},
-  {"letter":"N","word":"nose","pronunciation":"nohz","meaning":"จมูก"},
-  {"letter":"N","word":"net","pronunciation":"net","meaning":"ตาข่าย"},
-  {"letter":"N","word":"night","pronunciation":"nait","meaning":"กลางคืน"},
-  {"letter":"N","word":"nurse","pronunciation":"ners","meaning":"พยาบาล"},
-  {"letter":"N","word":"nine","pronunciation":"nain","meaning":"เก้า"},
-  {"letter":"O","word":"orange","pronunciation":"OR-inj","meaning":"ส้ม"},
-  {"letter":"O","word":"owl","pronunciation":"owl","meaning":"นกฮูก"},
-  {"letter":"O","word":"old","pronunciation":"ohld","meaning":"แก่"},
-  {"letter":"O","word":"open","pronunciation":"OH-pen","meaning":"เปิด"},
-  {"letter":"O","word":"office","pronunciation":"OFF-is","meaning":"สำนักงาน"},
-  {"letter":"P","word":"pen","pronunciation":"pen","meaning":"ปากกา"},
-  {"letter":"P","word":"pig","pronunciation":"pig","meaning":"หมู"},
-  {"letter":"P","word":"pencil","pronunciation":"PEN-sil","meaning":"ดินสอ"},
-  {"letter":"P","word":"paper","pronunciation":"PAY-per","meaning":"กระดาษ"},
-  {"letter":"P","word":"pizza","pronunciation":"PEET-za","meaning":"พิซซ่า"},
-  {"letter":"Q","word":"queen","pronunciation":"kween","meaning":"ราชินี"},
-  {"letter":"Q","word":"question","pronunciation":"KWES-chun","meaning":"คำถาม"},
-  {"letter":"Q","word":"quiet","pronunciation":"KWAI-et","meaning":"เงียบ"},
-  {"letter":"Q","word":"quick","pronunciation":"kwik","meaning":"เร็ว"},
-  {"letter":"Q","word":"quilt","pronunciation":"kwilt","meaning":"ผ้าห่มนวม"},
-  {"letter":"R","word":"rabbit","pronunciation":"RAB-it","meaning":"กระต่าย"},
-  {"letter":"R","word":"rain","pronunciation":"rayn","meaning":"ฝน"},
-  {"letter":"R","word":"red","pronunciation":"red","meaning":"สีแดง"},
-  {"letter":"R","word":"rice","pronunciation":"rais","meaning":"ข้าว"},
-  {"letter":"R","word":"room","pronunciation":"room","meaning":"ห้อง"},
-  {"letter":"S","word":"sun","pronunciation":"sun","meaning":"ดวงอาทิตย์"},
-  {"letter":"S","word":"star","pronunciation":"star","meaning":"ดาว"},
-  {"letter":"S","word":"school","pronunciation":"skool","meaning":"โรงเรียน"},
-  {"letter":"S","word":"shirt","pronunciation":"shert","meaning":"เสื้อเชิ้ต"},
-  {"letter":"S","word":"snake","pronunciation":"snayk","meaning":"งู"},
-  {"letter":"T","word":"table","pronunciation":"TAY-bul","meaning":"โต๊ะ"},
-  {"letter":"T","word":"teacher","pronunciation":"TEE-cher","meaning":"ครู"},
-  {"letter":"T","word":"tree","pronunciation":"tree","meaning":"ต้นไม้"},
-  {"letter":"T","word":"train","pronunciation":"trayn","meaning":"รถไฟ"},
-  {"letter":"T","word":"tiger","pronunciation":"TAI-ger","meaning":"เสือ"},
-  {"letter":"U","word":"umbrella","pronunciation":"um-BREL-a","meaning":"ร่ม"},
-  {"letter":"U","word":"uncle","pronunciation":"UNG-kul","meaning":"ลุง"},
-  {"letter":"U","word":"up","pronunciation":"up","meaning":"ขึ้น"},
-  {"letter":"U","word":"under","pronunciation":"UN-der","meaning":"ใต้"},
-  {"letter":"U","word":"uniform","pronunciation":"YOO-ni-form","meaning":"เครื่องแบบ"},
-  {"letter":"V","word":"van","pronunciation":"van","meaning":"รถตู้"},
-  {"letter":"V","word":"vase","pronunciation":"vays","meaning":"แจกัน"},
-  {"letter":"V","word":"vegetable","pronunciation":"VEJ-ta-bul","meaning":"ผัก"},
-  {"letter":"V","word":"violin","pronunciation":"vai-o-LIN","meaning":"ไวโอลิน"},
-  {"letter":"V","word":"voice","pronunciation":"vois","meaning":"เสียง"},
-  {"letter":"W","word":"water","pronunciation":"WAW-ter","meaning":"น้ำ"},
-  {"letter":"W","word":"window","pronunciation":"WIN-doh","meaning":"หน้าต่าง"},
-  {"letter":"W","word":"watch","pronunciation":"woch","meaning":"นาฬิกาข้อมือ"},
-  {"letter":"W","word":"white","pronunciation":"wait","meaning":"สีขาว"},
-  {"letter":"W","word":"woman","pronunciation":"WUM-an","meaning":"ผู้หญิง"},
-  {"letter":"X","word":"x-ray","pronunciation":"EKS-ray","meaning":"เอกซเรย์"},
-  {"letter":"X","word":"box","pronunciation":"boks","meaning":"กล่อง"},
-  {"letter":"X","word":"fox","pronunciation":"foks","meaning":"สุนัขจิ้งจอก"},
-  {"letter":"X","word":"six","pronunciation":"siks","meaning":"หก"},
-  {"letter":"X","word":"taxi","pronunciation":"TAK-see","meaning":"แท็กซี่"},
-  {"letter":"Y","word":"yellow","pronunciation":"YEL-oh","meaning":"สีเหลือง"},
-  {"letter":"Y","word":"yo-yo","pronunciation":"YOH-yoh","meaning":"โยโย่"},
-  {"letter":"Y","word":"yard","pronunciation":"yard","meaning":"สนาม"},
-  {"letter":"Y","word":"young","pronunciation":"yung","meaning":"อายุน้อย"},
-  {"letter":"Y","word":"year","pronunciation":"yeer","meaning":"ปี"},
-  {"letter":"Z","word":"zebra","pronunciation":"ZEE-bra","meaning":"ม้าลาย"},
-  {"letter":"Z","word":"zoo","pronunciation":"zoo","meaning":"สวนสัตว์"},
-  {"letter":"Z","word":"zero","pronunciation":"ZEE-roh","meaning":"ศูนย์"},
-  {"letter":"Z","word":"zip","pronunciation":"zip","meaning":"ซิป"},
-  {"letter":"Z","word":"zone","pronunciation":"zohn","meaning":"เขต"}
+  {
+    "word": "ant",
+    "meaning": "มด",
+    "grade": 1,
+    "group": 1,
+    "type": "noun"
+  },
+  {
+    "word": "pan",
+    "meaning": "กระทะ",
+    "grade": 1,
+    "group": 1,
+    "type": "noun"
+  },
+  {
+    "word": "sit",
+    "meaning": "นั่ง",
+    "grade": 1,
+    "group": 1,
+    "type": "verb"
+  },
+  {
+    "word": "pants",
+    "meaning": "กางเกงขายาว",
+    "grade": 4,
+    "group": 1,
+    "type": "noun"
+  },
+  {
+    "word": "pass",
+    "meaning": "ผ่าน",
+    "grade": 4,
+    "group": 1,
+    "type": "verb"
+  },
+  {
+    "word": "past",
+    "meaning": "ผ่านไป, สมัยก่อน, แต่ก่อน",
+    "grade": 5,
+    "group": 1,
+    "type": "noun"
+  },
+  {
+    "word": "cat",
+    "meaning": "แมว",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "dad",
+    "meaning": "พ่อ",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "desk",
+    "meaning": "โต๊ะเรียน",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "ham",
+    "meaning": "เนื้อขาหมูรมควัน",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "kick",
+    "meaning": "เตะ",
+    "grade": 1,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "kid",
+    "meaning": "เด็ก",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "man",
+    "meaning": "ผู้ชาย",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "map",
+    "meaning": "แผนที่",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "panda",
+    "meaning": "หมีแพนด้า",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "pen",
+    "meaning": "ปากกา",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "pet",
+    "meaning": "สัตว์เลี้ยง",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "rat",
+    "meaning": "หนู",
+    "grade": 1,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "sad",
+    "meaning": "เศร้า",
+    "grade": 1,
+    "group": 2,
+    "type": "adjective"
+  },
+  {
+    "word": "stand",
+    "meaning": "ยืน",
+    "grade": 1,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "ask",
+    "meaning": "ถาม",
+    "grade": 2,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "can",
+    "meaning": "กระป๋อง. สามารถ",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "cap",
+    "meaning": "หมวกแก็ป",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "hand",
+    "meaning": "มือ",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "hat",
+    "meaning": "หมวก",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "hen",
+    "meaning": "แม่ไก่",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "pick",
+    "meaning": "เลือก, หยิบ, จับ",
+    "grade": 2,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "stamp",
+    "meaning": "ดวงตราไปรษณียากร",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "tennis",
+    "meaning": "กีฬาเทนนิส",
+    "grade": 2,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "act",
+    "meaning": "การแสดง,การกระทา",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "drink",
+    "meaning": "ดืม่",
+    "grade": 3,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "hit",
+    "meaning": "ตี",
+    "grade": 3,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "ink",
+    "meaning": "หมึก น้าหมึก",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "kitten",
+    "meaning": "ลูกแมว",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "neck",
+    "meaning": "คอ",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "nest",
+    "meaning": "รัง",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "sand",
+    "meaning": "ทราย",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "stick",
+    "meaning": "กิ่งไม้,ก้านไม้",
+    "grade": 3,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "camp",
+    "meaning": "ค่ายพัก, เพิงพัก",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "hip",
+    "meaning": "สะโพก",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "insect",
+    "meaning": "แมลง",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "print",
+    "meaning": "พิมพ์",
+    "grade": 4,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "send",
+    "meaning": "ส่ง",
+    "grade": 4,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "sick",
+    "meaning": "ป่วย",
+    "grade": 4,
+    "group": 2,
+    "type": "adjective"
+  },
+  {
+    "word": "ski",
+    "meaning": "กระดานสกี",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "snack",
+    "meaning": "อาหารว่าง",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "spend",
+    "meaning": "ใช้เงิน",
+    "grade": 4,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "stem",
+    "meaning": "ลาต้น",
+    "grade": 4,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "crisps",
+    "meaning": "มันฝรั่งทอดกรอบ",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "end",
+    "meaning": "จุดจบ ปลายสุด",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "happen",
+    "meaning": "เกิดขึ้น",
+    "grade": 5,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "kind",
+    "meaning": "ใจดี",
+    "grade": 5,
+    "group": 2,
+    "type": "adjective"
+  },
+  {
+    "word": "miss",
+    "meaning": "คิดถึง, พลาด",
+    "grade": 5,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "napkin",
+    "meaning": "ผ้ากันเปื้อน",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "picnic",
+    "meaning": "การไปเทีย่ วและนาอาหารไปทานนอกบ้าน",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "rent",
+    "meaning": "เช่า",
+    "grade": 5,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "rest",
+    "meaning": "พักผ่อน, การพักผ่อน",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "sink",
+    "meaning": "อ่างล้างจาน, จม",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "skip",
+    "meaning": "ข้าม, เขย่ง, กระโดด",
+    "grade": 5,
+    "group": 2,
+    "type": "verb"
+  },
+  {
+    "word": "tent",
+    "meaning": "เต๊นท์",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "trip",
+    "meaning": "การเดินทาง",
+    "grade": 5,
+    "group": 2,
+    "type": "noun"
+  },
+  {
+    "word": "bag",
+    "meaning": "กระเป๋า,ย่าม",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bat",
+    "meaning": "ค้างคาว",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "big",
+    "meaning": "ใหญ่",
+    "grade": 1,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "bin",
+    "meaning": "ถังขยะ",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bus",
+    "meaning": "รถประจาทาง",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "class",
+    "meaning": "ชั้นเรียน",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "cup",
+    "meaning": "ถ้วยกาแฟ",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "cut",
+    "meaning": "ตัด",
+    "grade": 1,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "dog",
+    "meaning": "สุนัข",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "dot",
+    "meaning": "จุด",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "egg",
+    "meaning": "ไข่",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "fan",
+    "meaning": "พัดลม",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "fun",
+    "meaning": "ความสนุกสนาน",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "glass",
+    "meaning": "แก้วน้า",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "king",
+    "meaning": "พระราชา",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "leg",
+    "meaning": "ขา",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lemon",
+    "meaning": "มะนาว",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "long",
+    "meaning": "ยาว",
+    "grade": 1,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "milk",
+    "meaning": "นม",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "mom",
+    "meaning": "แม่",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "rabbit",
+    "meaning": "กระต่าย",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "ring",
+    "meaning": "แหวน",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "salad",
+    "meaning": "สลัดผัก",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "sing",
+    "meaning": "ร้องเพลง",
+    "grade": 1,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "smell",
+    "meaning": "ได้กลิ่น,ดมกลิ่น",
+    "grade": 1,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "song",
+    "meaning": "เพลง",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "stop",
+    "meaning": "หยุด",
+    "grade": 1,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "sun",
+    "meaning": "ดวงอาทิตย์",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "top",
+    "meaning": "ลูกข่าง",
+    "grade": 1,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bank",
+    "meaning": "ธนาคาร",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bed",
+    "meaning": "เตียงนอน",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "clap",
+    "meaning": "ปรบมือ",
+    "grade": 2,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "clock",
+    "meaning": "นาฬิกาติดผนัง",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "fat",
+    "meaning": "อ้วน",
+    "grade": 2,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "fin",
+    "meaning": "ครีบ",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "frog",
+    "meaning": "กบ",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "gum",
+    "meaning": "หมากฝรั่ง",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "help",
+    "meaning": "ช่วยเหลือ",
+    "grade": 2,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "hot",
+    "meaning": "ร้อน",
+    "grade": 2,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "left",
+    "meaning": "ข้างซ้าย",
+    "grade": 2,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "mango",
+    "meaning": "มะม่วง",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "old",
+    "meaning": "แก่, ชรา",
+    "grade": 2,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "pig",
+    "meaning": "หมู",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "robot",
+    "meaning": "หุ่นยนต์",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "rock",
+    "meaning": "หิน, โขดหิน",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "run",
+    "meaning": "วิ่ง",
+    "grade": 2,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "socks",
+    "meaning": "ถุงเท้า",
+    "grade": 2,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "spell",
+    "meaning": "สะกด",
+    "grade": 2,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "tell",
+    "meaning": "บอก",
+    "grade": 2,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "basket",
+    "meaning": "ตะกร้า",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bell",
+    "meaning": "กระดิ่ง,ระฆัง",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "blank",
+    "meaning": "ว่าง ,ว่างเปล่า",
+    "grade": 3,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "bottom",
+    "meaning": "ก้น",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "bug",
+    "meaning": "แมลงปีกแข็ง",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "cross",
+    "meaning": "เครื่องหมายกากบาท",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "drum",
+    "meaning": "กลอง",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "duck",
+    "meaning": "เป็ด",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "flag",
+    "meaning": "ธง",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "golf",
+    "meaning": "กีฬากอล์ฟ",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "grass",
+    "meaning": "หญ้า",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "gun",
+    "meaning": "ปืน",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "hippo",
+    "meaning": "ฮิบโปโปเตมัส",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "hold",
+    "meaning": "ถือ,จับ",
+    "grade": 3,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "hop",
+    "meaning": "กระโดด",
+    "grade": 3,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "hut",
+    "meaning": "กระท่อม",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lock",
+    "meaning": "กุญแจ แม่กุญแจ",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "log",
+    "meaning": "ซุง ท่อนซุง",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "mop",
+    "meaning": "ไม้ถูพื้น",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "pomelo",
+    "meaning": "ส้มโอ",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "salt",
+    "meaning": "เกลือ",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "sofa",
+    "meaning": "โซฟา",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "truck",
+    "meaning": "รถบรรทุก",
+    "grade": 3,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "baht",
+    "meaning": "หน่วยเงินตราของไทย",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "blind",
+    "meaning": "ซึ่งตาบอด",
+    "grade": 4,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "buffalo",
+    "meaning": "ควาย",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "closet",
+    "meaning": "ตู้",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "club",
+    "meaning": "สโมสร",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "cold",
+    "meaning": "เย็น",
+    "grade": 4,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "dust",
+    "meaning": "ฝุ่น",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "fill",
+    "meaning": "เติม, บรรจุ",
+    "grade": 4,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "film",
+    "meaning": "ฟิล์ม, ภาพยนตร์",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "find",
+    "meaning": "หา, ค้น, พบ",
+    "grade": 4,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "ghost",
+    "meaning": "ผี",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "hill",
+    "meaning": "เนินเขา",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "kilo",
+    "meaning": "กิโลกรัม",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lab",
+    "meaning": "ห้องปฏิบัติการ",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lips",
+    "meaning": "ริมฝีปาก",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "longan",
+    "meaning": "ลาใย",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lotus",
+    "meaning": "ดอกบัว",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "melon",
+    "meaning": "แคนตาลูป",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "monk",
+    "meaning": "พระสงฆ์",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "mug",
+    "meaning": "แก้วขนาดใหญ่มีหูจับ",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "nun",
+    "meaning": "แม่ชี",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "omelet",
+    "meaning": "ไข่เจียว",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "onion",
+    "meaning": "หัวหอมใหญ่",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "pill",
+    "meaning": "ยาเม็ด",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "planet",
+    "meaning": "ดาวเคราะห์",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "plant",
+    "meaning": "พืช",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "plum",
+    "meaning": "ต้นพลัม",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "pocket",
+    "meaning": "กระเป๋าหรือถุงใบเล็กๆ",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "poll",
+    "meaning": "การสารวจความคิดเห็น",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "pull",
+    "meaning": "ดึง",
+    "grade": 4,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "rob",
+    "meaning": "ปล้น",
+    "grade": 4,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "rocket",
+    "meaning": "จรวด",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "sell",
+    "meaning": "ขาย",
+    "grade": 4,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "soda",
+    "meaning": "โซดา",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "spring",
+    "meaning": "ฤดูใบไม้ผลิ",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "tofu",
+    "meaning": "เต้าหู้",
+    "grade": 4,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "button",
+    "meaning": "กระดุม",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "clinic",
+    "meaning": "คลินิค",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "craft",
+    "meaning": "งานศิลปะที่ทาด้วยมือ",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "habit",
+    "meaning": "นิสัย",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "hiking",
+    "meaning": "การเดินเขา",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "lend",
+    "meaning": "ให้ยืม",
+    "grade": 5,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "menu",
+    "meaning": "รายการอาหาร",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "pilot",
+    "meaning": "นักบิน",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "plug",
+    "meaning": "จุก, เสียบ",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "rhino",
+    "meaning": "แรด",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "ribbon",
+    "meaning": "ริบบิ้น, โบว์",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "roll",
+    "meaning": "ม้วนเอกสาร, ม้วน",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "rug",
+    "meaning": "พรม",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "salon",
+    "meaning": "ร้านเสริมสวย",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "silent",
+    "meaning": "เงียบสงัด",
+    "grade": 5,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "staff",
+    "meaning": "คณะผู้ทางาน",
+    "grade": 5,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "strong",
+    "meaning": "แข็งแรง",
+    "grade": 5,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "bill",
+    "meaning": "ใบแจ้งหนี้",
+    "grade": 6,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "helmet",
+    "meaning": "หมวกกันน็อค",
+    "grade": 6,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "plump",
+    "meaning": "ท้วม",
+    "grade": 6,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "soft",
+    "meaning": "นุ่ม",
+    "grade": 6,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "string",
+    "meaning": "เชือก",
+    "grade": 6,
+    "group": 3,
+    "type": "noun"
+  },
+  {
+    "word": "upset",
+    "meaning": "ทาให้เสีย, ก่อกวน",
+    "grade": 6,
+    "group": 3,
+    "type": "verb"
+  },
+  {
+    "word": "useful",
+    "meaning": "มีประโยชน์",
+    "grade": 6,
+    "group": 3,
+    "type": "adjective"
+  },
+  {
+    "word": "bee",
+    "meaning": "ผึ้ง",
+    "grade": 1,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "goat",
+    "meaning": "แพะ",
+    "grade": 1,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "meet",
+    "meaning": "พบ, เจอ",
+    "grade": 1,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "see",
+    "meaning": "เห็น",
+    "grade": 1,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "tree",
+    "meaning": "ต้นไม้",
+    "grade": 1,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "board",
+    "meaning": "กระดาน",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "boat",
+    "meaning": "เรือ",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "jam",
+    "meaning": "แยม, ผลไม้กวนกับน้าตาล",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "job",
+    "meaning": "งาน, อาชีพ",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "jug",
+    "meaning": "เหยือก",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "paint",
+    "meaning": "ระบายสี",
+    "grade": 2,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "rain",
+    "meaning": "ฝน",
+    "grade": 2,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "beef",
+    "meaning": "เนื้อวัว",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "coffee",
+    "meaning": "กาแฟ",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "correct",
+    "meaning": "ถูกต้อง",
+    "grade": 3,
+    "group": 4,
+    "type": "adjective"
+  },
+  {
+    "word": "doctor",
+    "meaning": "แพทย์",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "jacket",
+    "meaning": "เสื้อแจ็กแก็ต",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "keep",
+    "meaning": "เก็บรักษา",
+    "grade": 3,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "pie",
+    "meaning": "ขนมพาย",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "pork",
+    "meaning": "เนื้อหมู",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "sleep",
+    "meaning": "นอนหลับ",
+    "grade": 3,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "snail",
+    "meaning": "หอยทาก",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "soap",
+    "meaning": "สบู่",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "soldier",
+    "meaning": "ทหาร",
+    "grade": 3,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "bored",
+    "meaning": "ทาให้เบื่อ",
+    "grade": 4,
+    "group": 4,
+    "type": "adjective"
+  },
+  {
+    "word": "canteen",
+    "meaning": "ร้านอาหารในค่ายทหารหรือโรงเรียน",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "coat",
+    "meaning": "เสื้อคลุม",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "deep",
+    "meaning": "ลึก",
+    "grade": 4,
+    "group": 4,
+    "type": "adjective"
+  },
+  {
+    "word": "feed",
+    "meaning": "ให้อาหาร(สัตว์), เลี้ยง",
+    "grade": 4,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "forecast",
+    "meaning": "พยากรณ์",
+    "grade": 4,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "fork",
+    "meaning": "ส้อม",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "morning",
+    "meaning": "เวลาเช้า",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "nail",
+    "meaning": "เล็บ",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "road",
+    "meaning": "ถนน",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "seed",
+    "meaning": "เมล็ด",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "street",
+    "meaning": "ถนน",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "tail",
+    "meaning": "หาง",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "uniform",
+    "meaning": "เครื่องแบบ",
+    "grade": 4,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "actor",
+    "meaning": "นักแสดงชาย",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "diet",
+    "meaning": "อาหาร, โภชนาการ",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "float",
+    "meaning": "ลอย",
+    "grade": 5,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "forest",
+    "meaning": "ป่า",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "horn",
+    "meaning": "แตร, เขาสัตว์",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "koala",
+    "meaning": "หมีโคอะล่า",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "sailor",
+    "meaning": "กะลาสีเรือ",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "storm",
+    "meaning": "พายุ",
+    "grade": 5,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "afraid",
+    "meaning": "กลัว",
+    "grade": 6,
+    "group": 4,
+    "type": "adjective"
+  },
+  {
+    "word": "bleed",
+    "meaning": "เลือดไหล",
+    "grade": 6,
+    "group": 4,
+    "type": "verb"
+  },
+  {
+    "word": "brain",
+    "meaning": "สมอง",
+    "grade": 6,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "grain",
+    "meaning": "เมล็ดข้าว",
+    "grade": 6,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "jail",
+    "meaning": "คุก",
+    "grade": 6,
+    "group": 4,
+    "type": "noun"
+  },
+  {
+    "word": "book",
+    "meaning": "หนังสือ",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "broom",
+    "meaning": "ไม้กวาด",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "door",
+    "meaning": "ประตู",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "food",
+    "meaning": "อาหาร",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "foot",
+    "meaning": "เท้า",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "look",
+    "meaning": "ดู,มองดู",
+    "grade": 1,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "moon",
+    "meaning": "ดวงจันทร์",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "pool",
+    "meaning": "สระน้า",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "roof",
+    "meaning": "หลังคา",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "room",
+    "meaning": "ห้อง",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "swim",
+    "meaning": "ว่ายน้า",
+    "grade": 1,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "van",
+    "meaning": "รถตู้",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wig",
+    "meaning": "ผมปลอม",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "zebra",
+    "meaning": "ม้าลาย",
+    "grade": 1,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "boots",
+    "meaning": "รองเท้าหุ้มข้อหรือหุ้มขา",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "cook",
+    "meaning": "ปรุงหรือทาอาหาร",
+    "grade": 2,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "cool",
+    "meaning": "เย็น",
+    "grade": 2,
+    "group": 5,
+    "type": "adjective"
+  },
+  {
+    "word": "floor",
+    "meaning": "พื้นห้อง, ชั้นของตึก",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "gloves",
+    "meaning": "ถุงมือ",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "notebook",
+    "meaning": "สมุดบันทึก",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "week",
+    "meaning": "สัปดาห์",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "weekend",
+    "meaning": "วันหยุดสุดสัปดาห์",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "worm",
+    "meaning": "หนอน",
+    "grade": 2,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "bedroom",
+    "meaning": "ห้องนอน",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "noon",
+    "meaning": "เที่ยงวัน",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "pizza",
+    "meaning": "พิซซ่า",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "sweet",
+    "meaning": "หวาน",
+    "grade": 3,
+    "group": 5,
+    "type": "adjective"
+  },
+  {
+    "word": "swing",
+    "meaning": "ชิงช้า",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "violin",
+    "meaning": "ไวโอลิน",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wing",
+    "meaning": "ปีก",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wolf",
+    "meaning": "หมาป่า",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wood",
+    "meaning": "ไม้",
+    "grade": 3,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "root",
+    "meaning": "ราก",
+    "grade": 4,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "spoon",
+    "meaning": "ช้อน",
+    "grade": 4,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wet",
+    "meaning": "เปียก",
+    "grade": 4,
+    "group": 5,
+    "type": "adjective"
+  },
+  {
+    "word": "work",
+    "meaning": "ทางาน",
+    "grade": 4,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "guava",
+    "meaning": "ฝรั่ง",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "kiwi",
+    "meaning": "ผลกีวี",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "oven",
+    "meaning": "เตาอบ",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "poor",
+    "meaning": "จน, น่าสงสาร",
+    "grade": 5,
+    "group": 5,
+    "type": "adjective"
+  },
+  {
+    "word": "sweep",
+    "meaning": "กวาด",
+    "grade": 5,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "vet",
+    "meaning": "สัตวแพทย์",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "visit",
+    "meaning": "เยี่ยมเยียน,เยี่ยมชม",
+    "grade": 5,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "wait",
+    "meaning": "รอ, รอคอย",
+    "grade": 5,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "waitress",
+    "meaning": "บริกรหญิง",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "wand",
+    "meaning": "ไม้เรียว, ไม้คฑา",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "win",
+    "meaning": "ชนะ",
+    "grade": 5,
+    "group": 5,
+    "type": "verb"
+  },
+  {
+    "word": "world",
+    "meaning": "โลก",
+    "grade": 5,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "flood",
+    "meaning": "น้าท่วม",
+    "grade": 6,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "groom",
+    "meaning": "เจ้าบ่าว",
+    "grade": 6,
+    "group": 5,
+    "type": "noun"
+  },
+  {
+    "word": "box",
+    "meaning": "กล่อง",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "cry",
+    "meaning": "ร้องไห้",
+    "grade": 1,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "fish",
+    "meaning": "ปลา",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "fox",
+    "meaning": "สุนัขจิ้งจอก",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "happy",
+    "meaning": "มีความสุข",
+    "grade": 1,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "school",
+    "meaning": "โรงเรียน",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "sheep",
+    "meaning": "แกะ",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "ship",
+    "meaning": "เรือ",
+    "grade": 1,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "short",
+    "meaning": "สั้น,เตี้ย",
+    "grade": 1,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "ugly",
+    "meaning": "น่าเกลียด",
+    "grade": 1,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "candy",
+    "meaning": "ลูกอม",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "chat",
+    "meaning": "คุยเล่น",
+    "grade": 2,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "check",
+    "meaning": "ตรวจสอบ, การตรวจสอบ",
+    "grade": 2,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "chicken",
+    "meaning": "ไก่, เนื้อไก่",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "children",
+    "meaning": "เด็กหลายคน",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "chilli",
+    "meaning": "พริก",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "chip",
+    "meaning": "แผ่นมันฝรั่งทอดกรอบ",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "dish",
+    "meaning": "จาน",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "family",
+    "meaning": "ครอบครัว",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "finish",
+    "meaning": "เสร็จ, สาเร็จ",
+    "grade": 2,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "fly",
+    "meaning": "บิน",
+    "grade": 2,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "hungry",
+    "meaning": "หิวกระหาย",
+    "grade": 2,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "lady",
+    "meaning": "ผู้หญิง สุภาพสตรี",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "match",
+    "meaning": "การเข้าชุดกัน",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "puppy",
+    "meaning": "ลูกสุนัข",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "relax",
+    "meaning": "รู้สึกผ่อนคลาย",
+    "grade": 2,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "sandwich",
+    "meaning": "ขนมปังแซนด์วิช",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "sorry",
+    "meaning": "ขอโทษ, ขออภัย",
+    "grade": 2,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "story",
+    "meaning": "เรื่องราว, เรื่องเล่า",
+    "grade": 2,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "bathroom",
+    "meaning": "ห้องน้า",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "body",
+    "meaning": "ร่างกาย",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "english",
+    "meaning": "ภาษาอังกฤษ",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "fishing",
+    "meaning": "กีฬาตกปลา",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "goldfish",
+    "meaning": "ปลาทอง",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "lunch",
+    "meaning": "อาหารมื้อกลางวัน",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "math",
+    "meaning": "วิชาคณิตศาสตร์",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "month",
+    "meaning": "เดือน",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "path",
+    "meaning": "ทางเดิน",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "rainy",
+    "meaning": "ฝนตกชุก",
+    "grade": 3,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "shampoo",
+    "meaning": "ยาสระผม",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "shorts",
+    "meaning": "กางเกงขาสั้น",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "study",
+    "meaning": "เรียน",
+    "grade": 3,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "toothbrush",
+    "meaning": "แปรงสีฟัน",
+    "grade": 3,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "wash",
+    "meaning": "ซักล้าง",
+    "grade": 3,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "boxing",
+    "meaning": "การชกมวย",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "branch",
+    "meaning": "กิ่งไม้, สาขา",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "brush",
+    "meaning": "พู่กัน, แปรง",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "chin",
+    "meaning": "คาง",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "clothes",
+    "meaning": "เสื้อผ้า",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "copy",
+    "meaning": "สาเนา",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "dry",
+    "meaning": "แห้ง",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "flash",
+    "meaning": "ไฟกระพริบ",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "funny",
+    "meaning": "สนุก, ตลก",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "jelly",
+    "meaning": "วุ้น",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "kitchen",
+    "meaning": "ครัว",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "orchid",
+    "meaning": "กล้วยไม้",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "push",
+    "meaning": "ผลัก",
+    "grade": 4,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "shelf",
+    "meaning": "ชั้นวางของ,หิ้งวางของ",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "shop",
+    "meaning": "ร้านค้า",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "sunny",
+    "meaning": "แดดจ้า",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "syrup",
+    "meaning": "น้าเชื่อม",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "thin",
+    "meaning": "ผอม,บาง",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "windy",
+    "meaning": "ซึ่งมีลมแรง",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "yolk",
+    "meaning": "ไข่แดง",
+    "grade": 4,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "yummy",
+    "meaning": "มีรสชาดดี",
+    "grade": 4,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "buddy",
+    "meaning": "เพื่อนคู่หู",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "hobby",
+    "meaning": "งานอดิเรก",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "itch",
+    "meaning": "อาการคัน โรคคัน",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "mix",
+    "meaning": "ผสม รวมกัน",
+    "grade": 5,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "ostrich",
+    "meaning": "นกกระจอกเทศ",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "punch",
+    "meaning": "น้าผลไม้",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "rich",
+    "meaning": "รวย, อุดมสมบูรณ์",
+    "grade": 5,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "shrimp",
+    "meaning": "กุ้งขนาดเล็ก",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "thick",
+    "meaning": "หนา",
+    "grade": 5,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "think",
+    "meaning": "คิด",
+    "grade": 5,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "trash",
+    "meaning": "ขยะ",
+    "grade": 5,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "wavy",
+    "meaning": "ซึ่งเป็นคลื่น",
+    "grade": 5,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "cash",
+    "meaning": "เงินสด",
+    "grade": 6,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "catch",
+    "meaning": "จับ,คว้า",
+    "grade": 6,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "exit",
+    "meaning": "ทางออก",
+    "grade": 6,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "fresh",
+    "meaning": "สดชื่น",
+    "grade": 6,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "messy",
+    "meaning": "ยุ่งเหยิง, ไม่เรียบร้อย",
+    "grade": 6,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "rubbish",
+    "meaning": "ขยะ",
+    "grade": 6,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "silly",
+    "meaning": "โง่",
+    "grade": 6,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "smooth",
+    "meaning": "นุ่ม, เรียบเนียน",
+    "grade": 6,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "thief",
+    "meaning": "ขโมย",
+    "grade": 6,
+    "group": 6,
+    "type": "noun"
+  },
+  {
+    "word": "tidy",
+    "meaning": "เรียบร้อย, สะอาด",
+    "grade": 6,
+    "group": 6,
+    "type": "adjective"
+  },
+  {
+    "word": "worry",
+    "meaning": "กังวล, เครียด",
+    "grade": 6,
+    "group": 6,
+    "type": "verb"
+  },
+  {
+    "word": "car",
+    "meaning": "รถยนต์",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "count",
+    "meaning": "นับ",
+    "grade": 1,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "eraser",
+    "meaning": "ยางลบ",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "farm",
+    "meaning": "ไร่นา,ฟาร์ม",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "farmer",
+    "meaning": "ชาวนา",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "jar",
+    "meaning": "โอ่ง",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "mouth",
+    "meaning": "ปาก",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "park",
+    "meaning": "สวนสาธารณะ",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "point",
+    "meaning": "ชี้, คะแนน, จุด",
+    "grade": 1,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "queen",
+    "meaning": "ราชินี",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "ruler",
+    "meaning": "ไม้บรรทัด",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "star",
+    "meaning": "ดวงดาว",
+    "grade": 1,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "start",
+    "meaning": "เริ่ม",
+    "grade": 1,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "arm",
+    "meaning": "แขน",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "card",
+    "meaning": "บัตรอวยพร",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "cherry",
+    "meaning": "ผลเชอร์รี่",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "glue",
+    "meaning": "กาว",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "group",
+    "meaning": "กลุ่ม",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "letter",
+    "meaning": "จดหมาย",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "paper",
+    "meaning": "แผ่นกระดาษ",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "person",
+    "meaning": "คน, บุคคล",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "round",
+    "meaning": "กลม, เป็นวงกลม",
+    "grade": 2,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "scooter",
+    "meaning": "ยานยนต์แบบจักรยานขนาดเล็ก",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "shark",
+    "meaning": "ฉลาม",
+    "grade": 2,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "art",
+    "meaning": "ศิลปะ",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "carrot",
+    "meaning": "แครรอท",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "computer",
+    "meaning": "คอมพิวเตอร์",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "dinner",
+    "meaning": "อาหารมื้อเย็น",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "garden",
+    "meaning": "สวน,สนามหญ้า",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "join",
+    "meaning": "เข้าด้วยกัน",
+    "grade": 3,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "parrot",
+    "meaning": "นกแก้ว",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "river",
+    "meaning": "แม่น้า",
+    "grade": 3,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "true",
+    "meaning": "จริง ,ถูก",
+    "grade": 3,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "butter",
+    "meaning": "เนยเหลว, สิ่งที่คล้ายเนย",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "clever",
+    "meaning": "ฉลาด",
+    "grade": 4,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "cloudy",
+    "meaning": "เมฆหนา, เมฆมาก",
+    "grade": 4,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "coin",
+    "meaning": "เหรียญ",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "cover",
+    "meaning": "ปกคลุม",
+    "grade": 4,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "dark",
+    "meaning": "มืด, ค่า",
+    "grade": 4,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "desert",
+    "meaning": "ทะเลทราย",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "monster",
+    "meaning": "สัตว์ประหลาด",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "pepper",
+    "meaning": "พริกไทย",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "quick",
+    "meaning": "รวดเร็ว,เร่งรีบ",
+    "grade": 4,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "scarf",
+    "meaning": "ผ้าพันคอ",
+    "grade": 4,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "camera",
+    "meaning": "กล้องถ่ายภาพ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "carpet",
+    "meaning": "พรม",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "carry",
+    "meaning": "ถือ, แบก, หิ้ว",
+    "grade": 5,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "driver",
+    "meaning": "คนขับรถ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "marker",
+    "meaning": "ปากกา, สิ่งที่ใช้ทาเครื่องหมาย",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "marry",
+    "meaning": "แต่งงาน",
+    "grade": 5,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "meter",
+    "meaning": "เมตร",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "part",
+    "meaning": "ส่วน, ชิ้นส่วน, ส่วนประกอบ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "poster",
+    "meaning": "ป้าย, ป้ายประกาศ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "sharp",
+    "meaning": "ตืน้",
+    "grade": 5,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "shout",
+    "meaning": "ตะโกน",
+    "grade": 5,
+    "group": 7,
+    "type": "verb"
+  },
+  {
+    "word": "slippers",
+    "meaning": "รองเท้าแตะ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "slippery",
+    "meaning": "ลื่น",
+    "grade": 5,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "smart",
+    "meaning": "ฉลาด",
+    "grade": 5,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "sound",
+    "meaning": "เสียง",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "stapler",
+    "meaning": "ที่เย็บกระดาษ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "sticker",
+    "meaning": "รูปลอกภาพ",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "term",
+    "meaning": "ภาคเรียน ระยะเวลาที่กาหนด",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "waiter",
+    "meaning": "บริกรชาย",
+    "grade": 5,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "charming",
+    "meaning": "มีเสน่ห์",
+    "grade": 6,
+    "group": 7,
+    "type": "adjective"
+  },
+  {
+    "word": "dessert",
+    "meaning": "ของหวาน",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "dollar",
+    "meaning": "หน่วยเงินตราอเมริกัน,ดอลล่าร์",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "ferry",
+    "meaning": "ท่าเรือข้ามฟาก",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "fever",
+    "meaning": "ไข้",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "garlic",
+    "meaning": "กระเทียม",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "guard",
+    "meaning": "ยาม",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "liquid",
+    "meaning": "ของเหลว",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "poison",
+    "meaning": "ยาพิษ",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "soil",
+    "meaning": "พื้นดิน, ผิวดิน",
+    "grade": 6,
+    "group": 7,
+    "type": "noun"
+  },
+  {
+    "word": "whisper",
+    "meaning": "เสียงกระซิบ",
+    "grade": 6,
+    "group": 7,
+    "type": "verb"
+  },
+{
+  "word": "sat",
+  "meaning": "นั่งอยู่",
+  "grade": 1,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "tap",
+  "meaning": "แตะ",
+  "grade": 1,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "tip",
+  "meaning": "ปลาย",
+  "grade": 1,
+  "group": 1,
+  "type": "noun"
+},
+{
+  "word": "nap",
+  "meaning": "งีบหลับ",
+  "grade": 1,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "pin",
+  "meaning": "หมุด",
+  "grade": 1,
+  "group": 1,
+  "type": "noun"
+},
+{
+  "word": "tin",
+  "meaning": "กระป๋อง",
+  "grade": 1,
+  "group": 1,
+  "type": "noun"
+},
+{
+  "word": "sip",
+  "meaning": "จิบ",
+  "grade": 1,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "tan",
+  "meaning": "สีน้ำตาลอ่อน",
+  "grade": 2,
+  "group": 1,
+  "type": "adjective"
+},
+{
+  "word": "nip",
+  "meaning": "หยิก",
+  "grade": 2,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "spin",
+  "meaning": "หมุน",
+  "grade": 2,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "snip",
+  "meaning": "ตัด",
+  "grade": 2,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "snap",
+  "meaning": "หักดังเป๊าะ",
+  "grade": 2,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "pant",
+  "meaning": "หอบ",
+  "grade": 2,
+  "group": 1,
+  "type": "verb"
+},
+{
+  "word": "span",
+  "meaning": "ช่วง",
+  "grade": 3,
+  "group": 1,
+  "type": "noun"
+}
 ]

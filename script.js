@@ -240,7 +240,6 @@ function renderList() {
     card.className = "word-card";
     card.innerHTML = `
       <strong>${item.word}</strong>
-      <span>/${item.pronunciation}/</span>
       <span class="meaning">${item.meaning}</span>
     `;
     elements.wordList.appendChild(card);
@@ -258,17 +257,15 @@ function renderWorksheet() {
       ? `
         <td>${index + 1}</td>
         <td>${item.word}</td>
-        <td>/${item.pronunciation}/</td>
-        <td>${item.meaning}</td>
         <td></td>
-      `
+        <td>${item.meaning}</td>
+        `
       : `
         <td>${index + 1}</td>
         <td></td>
         <td></td>
         <td></td>
-        <td></td>
-      `;
+        `;
     elements.worksheetBody.appendChild(row);
   });
 }
@@ -290,12 +287,12 @@ function renderFlashcard() {
   if (state.cardFlipped) {
     elements.cardLabel.textContent = "Meaning";
     elements.cardWord.textContent = current.meaning;
-    elements.cardPronunciation.textContent = current.word;
-    elements.cardMeaning.textContent = `/${current.pronunciation}/`;
+    elements.cardPronunciation.textContent = "";
+    elements.cardMeaning.textContent = "";
   } else {
     elements.cardLabel.textContent = `Pattern ${getWordPattern(current.word) || "word"}`;
     elements.cardWord.textContent = current.word;
-    elements.cardPronunciation.textContent = `/${current.pronunciation}/`;
+    elements.cardPronunciation.textContent = "";
     elements.cardMeaning.textContent = "Click Flip to show meaning.";
   }
 }
